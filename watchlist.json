@@ -1,0 +1,32 @@
+{
+  "cash_reserve_pct": 20,
+  "max_total_invested_pct": 80,
+  "default_max_allocation_pct": 5,
+  "symbols": [
+    {
+      "symbol": "SPY",
+      "description": "S&P 500 ETF — broad market exposure",
+      "max_allocation_pct": 15
+    },
+    {
+      "symbol": "QQQ",
+      "description": "Nasdaq-100 ETF — large-cap tech",
+      "max_allocation_pct": 10
+    },
+    {
+      "symbol": "NVDA",
+      "description": "NVIDIA — AI/GPU bellwether",
+      "max_allocation_pct": 8
+    },
+    {
+      "symbol": "AAPL",
+      "description": "Apple — large-cap consumer tech",
+      "max_allocation_pct": 8
+    },
+    {
+      "symbol": "MSFT",
+      "description": "Microsoft — large-cap cloud/AI",
+      "max_allocation_pct": 8
+    }
+  ]
+}
